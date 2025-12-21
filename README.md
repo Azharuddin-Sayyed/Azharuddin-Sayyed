@@ -1,5 +1,7 @@
 Azharuddin A. Sayyed | Data Analyst & Quality Professional
 
+🚀 Profile Summary
+
 Detailed-oriented and data-driven professional with over 10 years of experience in data analysis, profiling, and synthesizing complex datasets into strategic business insights. Skilled in leveraging SQL, Python, and Power BI to drive continuous improvement and foster global team collaboration.
 
 
@@ -24,7 +26,10 @@ Key Initiatives
 Monthly Quality Review Dashboard: Created a dynamic dashboard using advanced Excel and pivot modeling for real-time KPI tracking.
 Smart VBA Automation Tool: Developed a tool to streamline claim handler identification, enhancing the speed and accuracy of claims processing.
 
-# 📊Customer Shopping Behaviour Analysis
+
+🚀 Projects:
+
+1) 📊Customer Shopping Behaviour Analysis
 
 This project is an end-to-end data analysis pipeline on customer shopping behaviour.  
 It covers **data extraction, cleaning, exploratory data analysis (EDA) in Python, SQL querying in Mysql and dashboard development in Power BI**.
@@ -67,8 +72,6 @@ It covers **data extraction, cleaning, exploratory data analysis (EDA) in Python
    - Customer segmentation
    - Product performance
 
----
-
 ## 📊 Deliverables
 - Cleaned dataset
 - EDA report (plots & insights)
@@ -76,7 +79,7 @@ It covers **data extraction, cleaning, exploratory data analysis (EDA) in Python
 - Power BI dashboard for visualization
 
 
-## 📊 Sales Insights Dashboard – Power BI
+2) 📊 Sales Insights Dashboard – Power BI
 Developed an **interactive Sales Insights Dashboard** leveraging **Power BI** and **MySQL**.  
 - Designed and implemented **ETL processes** to ensure clean, reliable data.  
 - Applied **star schema modeling** for optimized query performance and scalability.  
@@ -85,7 +88,7 @@ Developed an **interactive Sales Insights Dashboard** leveraging **Power BI** an
 
 **Tech Stack:** Power BI | MySQL | SQL | ETL | Data Modeling  
 
-## 📈 E-Commerce Customer Purchase Prediction – Python
+3) 📈 E-Commerce Customer Purchase Prediction – Python
 ### 📝 Project Overview
 Developed a machine learning pipeline using Python and Scikit-learn to predict customer purchase behavior based on past interactions and demographic data.  
 The model achieved high accuracy, enabling targeted marketing strategies and demonstrating practical ML applications in business.  
