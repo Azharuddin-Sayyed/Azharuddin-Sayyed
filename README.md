@@ -1,4 +1,5 @@
 Azharuddin A. Sayyed | Data Analyst & Quality Professional
+
 Detailed-oriented and data-driven professional with over 10 years of experience in data analysis, profiling, and synthesizing complex datasets into strategic business insights. Skilled in leveraging SQL, Python, and Power BI to drive continuous improvement and foster global team collaboration.
 
 
