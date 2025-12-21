@@ -8,9 +8,8 @@ Detailed-oriented and data-driven professional with over 10 years of experience 
 🚀 Technical Skills
 
 Languages & Tools: SQL, Python, Excel (Advanced), Power BI.
+
 Data Analysis: Data Extraction, Cleaning, Visualization, and Profiling.
-Automation: VBA Automation, AI Integration, and Gen AI.
-Modeling: Pivot Modeling, Star Schema, and Machine Learning (Scikit-learn).
 
 
 💼 Professional Experience
