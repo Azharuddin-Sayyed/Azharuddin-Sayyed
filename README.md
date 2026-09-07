@@ -7,13 +7,13 @@ Detailed-oriented and data-driven professional with over 10 years of experience 
 
 🚀 Technical Skills
 
-Languages & Tools: SQL, Python, Excel (Advanced), Power BI.
+Languages & Tools: SQL, Python, Excel, Power BI, dbt, Snowflake
 
-Data Analysis: Data Extraction, Cleaning, Visualization, and Profiling.
+Data Analysis: Data Extraction, Cleaning, Visualization, ETL/ELT, Data pipeline.
 
 
 💼 Professional Experience
-Mphasis, Pune | Quality Analyst | 2011 – Present 
+Mphasis, Pune | Senior Analyst | 2011 – Present 
 
 
 Data Auditing: Analyzed and audited thousands of insurance claim transactions to identify trends in quality deviations and ensure strict compliance.
@@ -28,57 +28,7 @@ Smart VBA Automation Tool: Developed a tool to streamline claim handler identifi
 
 🚀 Projects:
 
-1) 📊Customer Shopping Behaviour Analysis
-
-This project is an end-to-end data analysis pipeline on customer shopping behaviour.  
-It covers **data extraction, cleaning, exploratory data analysis (EDA) in Python, SQL querying in Mysql and dashboard development in Power BI**.
-
-### 2. Data Preparation (Python)
-1. Place raw data in the `data/` folder.
-2. Run the Python script or notebook:
-3. This will:
-   - Load raw data
-   - Handle missing values
-   - Remove duplicates
-   - Save cleaned data as `data/cleaned_data.csv`
-
-### 3. Exploratory Data Analysis (EDA)
-1. Open `notebooks/eda.ipynb`.
-2. Run the notebook to generate:
-   - Summary statistics
-   - Visualizations (customer segments, purchase trends, etc.)
-   - Insights on shopping behaviour
-
-### 4. SQL Insights (MySQL)
-1. Import cleaned data into MySQL:
-   
-   LOAD DATA INFILE 'data/cleaned_data.csv'
-   INTO TABLE customer_data
-   FIELDS TERMINATED BY ','
-   IGNORE 1 ROWS;
-   
-2. Run queries from `sql/queries.sql` to extract insights such as:
-   - Top-selling products
-   - Customer purchase frequency
-   - Revenue contribution by category
-
-### 5. Power BI Dashboard
-1. Open `dashboard/customer_shopping.pbix` in Power BI Desktop.
-2. Connect to the MySQL database or cleaned CSV file.
-3. Refresh data to update visuals.
-4. Explore interactive dashboards:
-   - Sales trends
-   - Customer segmentation
-   - Product performance
-
-## 📊 Deliverables
-- Cleaned dataset
-- EDA report (plots & insights)
-- SQL queries for deeper analysis
-- Power BI dashboard for visualization
-
-
-2) 📊 Sales Insights Dashboard – Power BI
+1) 📊 Sales Insights Dashboard – Power BI
 Developed an **interactive Sales Insights Dashboard** leveraging **Power BI** and **MySQL**.  
 - Designed and implemented **ETL processes** to ensure clean, reliable data.  
 - Applied **star schema modeling** for optimized query performance and scalability.  
@@ -87,7 +37,7 @@ Developed an **interactive Sales Insights Dashboard** leveraging **Power BI** an
 
 **Tech Stack:** Power BI | MySQL | SQL | ETL | Data Modeling  
 
-3) 📈 E-Commerce Customer Purchase Prediction – Python
+2) 📈 E-Commerce Customer Purchase Prediction – Python
 ### 📝 Project Overview
 Developed a machine learning pipeline using Python and Scikit-learn to predict customer purchase behavior based on past interactions and demographic data.  
 The model achieved high accuracy, enabling targeted marketing strategies and demonstrating practical ML applications in business.  
@@ -102,4 +52,19 @@ The model achieved high accuracy, enabling targeted marketing strategies and dem
 ### 🛠️ Tech Stack
 - Programming: Python  
 - Libraries: Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn  
-- Environment: Google Colab  
+- Environment: Google Colab
+
+3) 🚀 Data Analytics project: Building an Analytics Warehouse with Snowflake & dbt
+
+end-to-end data transformation project using Snowflake + dbt + SQL.
+
+🔹 Designed a RAW → STAGING → MART architecture
+🔹 Built staging models for customer, order and store data
+🔹 Created dimensional models: dim_customer, dim_stores, fact_order
+🔹 Implemented dbt data quality tests
+🔹 Used source() for raw data and ref() for model dependencies
+🔹 Used Git/GitHub for version control
+
+Tech Stack: Snowflake | dbt | SQL | Git | GitHub
+
+This project helped me strengthen my understanding of ELT, dimensional modeling, data quality and analytics-ready data pipelines.
